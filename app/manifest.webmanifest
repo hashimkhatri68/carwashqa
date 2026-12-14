@@ -1,0 +1,26 @@
+{
+  "name": "CarWash24/7",
+  "short_name": "CarWash24/7",
+  "description": "Car wash & detailing management",
+  "id": "/carwashqa/app/",
+  "start_url": "/carwashqa/app/",
+  "scope": "/carwashqa/app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#03062F",
+  "theme_color": "#03062F",
+  "icons": [
+    {
+      "src": "/carwashqa/app/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/carwashqa/app/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
